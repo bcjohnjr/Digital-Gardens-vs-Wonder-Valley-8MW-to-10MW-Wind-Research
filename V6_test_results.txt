@@ -1,0 +1,11 @@
+test_base (__main__.TestV6.test_base) ... ok
+test_credit_balance (__main__.TestV6.test_credit_balance) ... ok
+test_dispatch (__main__.TestV6.test_dispatch) ... ok
+test_equal_service (__main__.TestV6.test_equal_service) ... ok
+test_optional_not_in_totals (__main__.TestV6.test_optional_not_in_totals) ... ok
+test_population_food (__main__.TestV6.test_population_food) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.019s
+
+OK

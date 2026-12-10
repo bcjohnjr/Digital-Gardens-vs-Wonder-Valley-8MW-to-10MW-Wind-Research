@@ -1,0 +1,4 @@
+scenario,ev_per_resident,km_per_ev_y,ice_L_per_100km,ev_wall_kWh_per_km,gasoline_kgCO2_L,incremental_EV_embodied_t_per_ev_y,produce_substitution,produce_baseline_kgCO2e_kg,produce_residual_kgCO2e_kg,seafood_substitution,seafood_baseline_kgCO2e_kg,seafood_residual_kgCO2e_kg
+low,0.10,12000,7.5,0.25,2.307,0.60,0.50,0.6,0.8,0.50,5.1,5.5
+central,0.25,14000,8.5,0.22,2.307,0.35,0.80,1.0,0.65,0.80,5.4,4.5
+high,0.40,16000,9.5,0.19,2.307,0.20,0.95,1.4,0.45,0.95,6.9,3.8

@@ -1,0 +1,11 @@
+{
+  "base_files_verified": 13,
+  "cases": 16,
+  "hours_per_case": 140160,
+  "total_hourly_steps": 2242560,
+  "V5_baseline_regressions": 4,
+  "max_balance_error_MW": 3.0890845437170356e-12,
+  "comparisons": 256,
+  "all_17_nodes": true,
+  "scope": "conditional partial inventories; no verified uptake or food lifecycle inventory; hypothetical gas energy-only firming"
+}

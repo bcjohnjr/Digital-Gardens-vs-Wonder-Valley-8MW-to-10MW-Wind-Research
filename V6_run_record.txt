@@ -1,0 +1,27 @@
+historical central V5_no_EV 1.521 0.0
+historical central low 1.588 0.0
+historical central central 1.0873 0.0
+historical central high 0.3555 0.0
+historical combined_adverse V5_no_EV 1.9258 12353.13
+historical combined_adverse low 2.0092 13403.73
+historical combined_adverse central 1.5374 15307.35
+historical combined_adverse high 0.8374 17476.49
+17-community central V5_no_EV 1.4317 0.0
+17-community central low 1.4978 0.0
+17-community central central 0.9956 0.0
+17-community central high 0.2625 0.0
+17-community combined_adverse V5_no_EV 1.7675 8073.24
+17-community combined_adverse low 1.8458 8782.63
+17-community combined_adverse central 1.3649 10068.21
+17-community combined_adverse high 0.6547 11512.06
+test_base (__main__.TestV6.test_base) ... ok
+test_credit_balance (__main__.TestV6.test_credit_balance) ... ok
+test_dispatch (__main__.TestV6.test_dispatch) ... ok
+test_equal_service (__main__.TestV6.test_equal_service) ... ok
+test_optional_not_in_totals (__main__.TestV6.test_optional_not_in_totals) ... ok
+test_population_food (__main__.TestV6.test_population_food) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.020s
+
+OK
