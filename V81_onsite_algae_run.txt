@@ -1,0 +1,4 @@
+central 558.6748086226811
+combined_adverse 1022.017869349863
+PASS: algae mass/N balance, baseline regression, incremental load, hourly power balance, approval baseline and matched comparisons.
+PASS: fan and dehumidification allocation equals original dryer electricity; all original mass and total energy columns match at 1e-12 relative tolerance. Dispatch inputs unchanged.

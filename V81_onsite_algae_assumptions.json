@@ -1,0 +1,42 @@
+{
+  "eligible_heads": 25000,
+  "coverage": 0.8,
+  "CH4_kg_head_y": 140,
+  "GWP": 27,
+  "dry_feed_kg_head_y": 21.9,
+  "efficacy": [
+    0,
+    0.2,
+    0.4,
+    0.6
+  ],
+  "output_penalty_t_head_y": 0.1,
+  "seafood_t": 36245,
+  "marine_fraction": 0.25,
+  "FCR": 1.3,
+  "feed_N": 0.07,
+  "fish_N_retention": 0.3,
+  "dissolved_N_fraction": 0.5,
+  "capture_fraction": 0.3,
+  "algae_N": 0.05,
+  "yield_kg_m2": 15,
+  "fresh_DM": 0.2,
+  "final_DM": 0.9,
+  "saleable_fraction": 0.9,
+  "culture_electric_kWh_kg": 10,
+  "culture_heat_kWh_kg": 5,
+  "dryer_heat_kWh_kg_water": 1.5,
+  "dryer_electric_kWh_kg_water": 0.5,
+  "nonenergy_kgCO2e_kg": 2,
+  "capex_CAD_m2": 500,
+  "opex_CAD_kg": 3,
+  "dryer_retrofit_CAD": 2000000,
+  "status": "Illustrative design, conditional approval and final-product efficacy. Not measured BC yield, eligible cattle or marine effluent. No separate nutrient, carbon storage or gas dryer credit.",
+  "dryer_fan_kWh_kg_water": 0.15,
+  "dryer_dehumidification_controls_kWh_kg_water": 0.35,
+  "dryer_air_temperature_C_screen": [
+    25,
+    35
+  ],
+  "dryer_design": "Low-temperature forced convection through shallow beds on perforated trays, variable-speed fans, recirculated dehumidified air, controlled exhaust and condensate handling. Specific electricity split is illustrative; no validated bromoform retention from airflow or temperature alone."
+}

@@ -1,0 +1,58 @@
+module,quantity,unit,substitution,residual_CI,net_Mt,annual_extra_cost_CAD
+additional farm fuel,0.0,ML HVO/year,1.0,25.0,0.0,0.0
+additional farm fuel,0.0,ML HVO/year,1.0,50.0,0.0,0.0
+additional farm fuel,0.0,ML HVO/year,1.0,75.0,0.0,0.0
+additional farm fuel,25.0,ML HVO/year,1.0,25.0,0.062067,45000000.0
+additional farm fuel,25.0,ML HVO/year,1.0,50.0,0.03924825,45000000.0
+additional farm fuel,25.0,ML HVO/year,1.0,75.0,0.0164295,45000000.0
+additional farm fuel,50.0,ML HVO/year,1.0,25.0,0.124134,90000000.0
+additional farm fuel,50.0,ML HVO/year,1.0,50.0,0.0784965,90000000.0
+additional farm fuel,50.0,ML HVO/year,1.0,75.0,0.032859,90000000.0
+licensed cannabis displacement,0.0,t dried flower/year,0.8,500.0,0.0,0.0
+licensed cannabis displacement,0.0,t dried flower/year,0.8,1000.0,0.0,0.0
+licensed cannabis displacement,0.0,t dried flower/year,0.8,2500.0,-0.0,0.0
+licensed cannabis displacement,0.0,t dried flower/year,1.0,500.0,0.0,0.0
+licensed cannabis displacement,0.0,t dried flower/year,1.0,1000.0,0.0,0.0
+licensed cannabis displacement,0.0,t dried flower/year,1.0,2500.0,0.0,0.0
+licensed cannabis displacement,1.0,t dried flower/year,0.8,500.0,0.0013264000000000001,500000.0
+licensed cannabis displacement,1.0,t dried flower/year,0.8,1000.0,0.0008264000000000001,500000.0
+licensed cannabis displacement,1.0,t dried flower/year,0.8,2500.0,-0.0006735999999999999,500000.0
+licensed cannabis displacement,1.0,t dried flower/year,1.0,500.0,0.001783,500000.0
+licensed cannabis displacement,1.0,t dried flower/year,1.0,1000.0,0.001283,500000.0
+licensed cannabis displacement,1.0,t dried flower/year,1.0,2500.0,-0.000217,500000.0
+licensed cannabis displacement,5.0,t dried flower/year,0.8,500.0,0.006632,2500000.0
+licensed cannabis displacement,5.0,t dried flower/year,0.8,1000.0,0.004132,2500000.0
+licensed cannabis displacement,5.0,t dried flower/year,0.8,2500.0,-0.0033679999999999995,2500000.0
+licensed cannabis displacement,5.0,t dried flower/year,1.0,500.0,0.008915,2500000.0
+licensed cannabis displacement,5.0,t dried flower/year,1.0,1000.0,0.006415,2500000.0
+licensed cannabis displacement,5.0,t dried flower/year,1.0,2500.0,-0.001085,2500000.0
+licensed cannabis displacement,10.0,t dried flower/year,0.8,500.0,0.013264,5000000.0
+licensed cannabis displacement,10.0,t dried flower/year,0.8,1000.0,0.008264,5000000.0
+licensed cannabis displacement,10.0,t dried flower/year,0.8,2500.0,-0.006735999999999999,5000000.0
+licensed cannabis displacement,10.0,t dried flower/year,1.0,500.0,0.01783,5000000.0
+licensed cannabis displacement,10.0,t dried flower/year,1.0,1000.0,0.01283,5000000.0
+licensed cannabis displacement,10.0,t dried flower/year,1.0,2500.0,-0.00217,5000000.0
+produce,115038.364,t/year,0.5,0.48750000000000004,0.001437979549999995,
+produce,115038.364,t/year,0.5,0.65,-0.017255754600000003,
+produce,115038.364,t/year,0.5,0.8125,-0.03594948875,
+produce,115038.364,t/year,0.8,0.48750000000000004,0.03594948875,
+produce,115038.364,t/year,0.8,0.65,0.017255754600000003,
+produce,115038.364,t/year,0.8,0.8125,-0.001437979549999995,
+produce,115038.364,t/year,1.0,0.48750000000000004,0.05895716155,
+produce,115038.364,t/year,1.0,0.65,0.0402634274,
+produce,115038.364,t/year,1.0,0.8125,0.02156969325,
+seafood,36244.964,t/year,0.5,3.375,-0.024465350699999992,
+seafood,36244.964,t/year,0.5,4.5,-0.06524093519999999,
+seafood,36244.964,t/year,0.5,5.625,-0.10601651969999999,
+seafood,36244.964,t/year,0.8,3.375,0.03425149098000001,
+seafood,36244.964,t/year,0.8,4.5,-0.006524093519999989,
+seafood,36244.964,t/year,0.8,5.625,-0.04729967801999999,
+seafood,36244.964,t/year,1.0,3.375,0.07339605210000001,
+seafood,36244.964,t/year,1.0,4.5,0.032620467600000015,
+seafood,36244.964,t/year,1.0,5.625,-0.008155116899999986,
+ICE fuel intensity (fixed EV distance and load),7.5,L/100km,1.0,0.35,0.5791909469850001,
+ICE fuel intensity (fixed EV distance and load),8.5,L/100km,1.0,0.35,0.669459044583,
+ICE fuel intensity (fixed EV distance and load),9.5,L/100km,1.0,0.35,0.7597271421810001,
+EV annualised incremental manufacturing,0.2,t/vehicle/year,1.0,0.2,0.6843013803035999,
+EV annualised incremental manufacturing,0.35,t/vehicle/year,1.0,0.35,0.6423786153035999,
+EV annualised incremental manufacturing,0.6,t/vehicle/year,1.0,0.6,0.5725073403035998,

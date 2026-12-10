@@ -1,0 +1,28 @@
+input keys ['W', 'S', 'H', 'L', 'IP', 'EP', 'IC', 'EC', 'Q']
+hourly fields ['wind_MW', 'solar_MW', 'hydro_MW', 'load_MW', 'network_loss_MW', 'import_MW', 'export_MW', 'B100_MW', 'HVO_MW', 'unserved_MW', 'curtail_MW', 'charge_MW', 'discharge_MW', 'soc_MWh', 'import_cap_MW', 'export_cap_MW', 'loss_residual_MW', 'balance_residual_MW']
+central 0 evening 1.2007 39.0888 0.0
+hourly fields ['wind_MW', 'solar_MW', 'hydro_MW', 'load_MW', 'network_loss_MW', 'import_MW', 'export_MW', 'B100_MW', 'HVO_MW', 'unserved_MW', 'curtail_MW', 'charge_MW', 'discharge_MW', 'soc_MWh', 'import_cap_MW', 'export_cap_MW', 'loss_residual_MW', 'balance_residual_MW']
+combined_adverse 0 evening 1.5695 39.0888 10103.2
+central 0.25 evening 1.0568 39.304 0.0
+central 0.25 managed 1.0495 39.304 0.0
+combined_adverse 0.25 evening 1.4392 39.304 10957.5
+combined_adverse 0.25 managed 1.4254 39.304 10458.6
+central 0.5 evening 0.9131 39.5192 0.0
+central 0.5 managed 0.8986 39.5192 0.0
+combined_adverse 0.5 evening 1.3098 39.5192 11873.9
+combined_adverse 0.5 managed 1.2823 39.5192 10877.5
+central 0.75 evening 0.7696 39.7344 0.0
+central 0.75 managed 0.748 39.7344 0.0
+combined_adverse 0.75 evening 1.1809 39.7344 12805.0
+combined_adverse 0.75 managed 1.1396 39.7344 11305.1
+central 1 evening 0.6262 39.9496 0.0
+central 1 managed 0.5974 39.9496 0.0
+combined_adverse 1 evening 1.0526 39.9496 13782.9
+combined_adverse 1 managed 0.9972 39.9496 11733.2
+          stress  firm_capex_CAD_kW  gasoline_CAD_L  incremental_EV   avoided_t_y  gross_incremental_funding_CAD_y  gross_CAD_t  ICE_price_CAD  EV_price_CAD  annual_EV_premium_CAD_y  avoided_baseline_vehicle_and_maintenance_CAD_y  incremental_charger_resource_CAD_y  avoided_household_fuel_spend_CAD_y  free_vehicle_transfer_capital_CAD_y  net_combined_expenditure_CAD_y  net_combined_expenditure_CAD_t  per_vehicle_gasoline_L  per_vehicle_free_charging_fuel_saving_CAD  per_vehicle_paid_grid_charge_CAD  whole_covenant_CAD_per_household
+         central               1250             1.8        279485.1 603282.531977                     1.336584e+09  2215.519740          31798         35000             1.009687e+08                                    1.142430e+09                        1.422605e+08                        577528010.64                         1.103656e+09                   -2.411127e+08                     -399.668013                  1148.0                                     2066.4                             462.0                      10618.537552
+         central               3000             1.8        279485.1 603282.531977                     1.360581e+09  2255.296148          31798         35000             1.009687e+08                                    1.142430e+09                        1.422605e+08                        577528010.64                         1.103656e+09                   -2.171163e+08                     -359.891605                  1148.0                                     2066.4                             462.0                      12902.516439
+combined_adverse               1250             1.8        279485.1 572356.398260                     1.328559e+09  2321.209627          31798         35000             1.009687e+08                                    1.142430e+09                        1.422605e+08                        577528010.64                         1.103656e+09                   -2.491379e+08                     -435.284568                  1148.0                                     2066.4                             462.0                      12250.844166
+combined_adverse               3000             1.8        279485.1 572356.398260                     1.354385e+09  2366.331509          31798         35000             1.009687e+08                                    1.142430e+09                        1.422605e+08                        577528010.64                         1.103656e+09                   -2.233121e+08                     -390.162686                  1148.0                                     2066.4                             462.0                      14577.229722
+PASS: household ledger, case counts, heat and farm no-double-count, charge conservation, V5 regression, balances, comparison arithmetic, matched/programme separation, funding reconciliation.
+PASS: 972 methane sensitivity rows; central conditional net 23,860 t/y; 438 t dry feed/y; C$8,760,000/y.
