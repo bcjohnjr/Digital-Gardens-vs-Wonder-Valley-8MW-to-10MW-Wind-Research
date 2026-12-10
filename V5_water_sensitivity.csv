@@ -1,0 +1,4 @@
+scenario,US_gal_per_MWh,annual_electricity_TWh,consumption_million_m3,developer_stated_allocation_million_m3,scope
+dry CCGT,2,39.77182082663497,0.30110529655070456,6,Generation cooling only; excludes IT and other uses
+wet CCGT,198,39.77182082663497,29.809424358519756,6,Generation cooling only; excludes IT and other uses
+wet CCS CCGT,378,39.77182082663497,56.90890104808317,6,Generation cooling only; excludes IT and other uses

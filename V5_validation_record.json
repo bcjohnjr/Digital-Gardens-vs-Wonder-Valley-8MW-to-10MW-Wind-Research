@@ -1,0 +1,23 @@
+{
+  "runtime_versions": {
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "numba": "0.65.1",
+    "matplotlib": "3.10.8",
+    "PIL": "12.3.0",
+    "pyproj": "3.7.2",
+    "python": "3.13.5"
+  },
+  "flat_environment": "Executed V5 commercial, capacity, four inherited unit tests, eight hourly runs, 30 additional runs, reconciliation, comparator sensitivities, map, figures and validation individually in isolated root with no nested data tree.",
+  "unit_tests": "4/4 passed",
+  "detailed_hourly_cases": 8,
+  "detailed_hourly_rows": 1121280,
+  "additional_cases": 30,
+  "additional_hour_steps": 4204800,
+  "v4_csv_regression": "7 CSV tables independently compared, all numerically equal within rtol 1e-10 / atol 1e-8",
+  "map_scale_geodesic_km": 99.9935,
+  "new_sensitivity_validation": "passed",
+  "remote_repository_updated": false,
+  "limitations": "No public data rights or reviewer anonymisation approval; no fresh raw-source processing, optimization or physical feasibility validation."
+}
