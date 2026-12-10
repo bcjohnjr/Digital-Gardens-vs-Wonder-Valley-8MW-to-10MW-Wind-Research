@@ -1,0 +1,21 @@
+input keys ['W', 'S', 'H', 'L', 'IP', 'EP', 'IC', 'EC', 'Q']
+hourly fields ['wind_MW', 'solar_MW', 'hydro_MW', 'load_MW', 'network_loss_MW', 'import_MW', 'export_MW', 'B100_MW', 'HVO_MW', 'unserved_MW', 'curtail_MW', 'charge_MW', 'discharge_MW', 'soc_MWh', 'import_cap_MW', 'export_cap_MW', 'loss_residual_MW', 'balance_residual_MW']
+central 0 evening 1.2007 39.0888 0.0
+hourly fields ['wind_MW', 'solar_MW', 'hydro_MW', 'load_MW', 'network_loss_MW', 'import_MW', 'export_MW', 'B100_MW', 'HVO_MW', 'unserved_MW', 'curtail_MW', 'charge_MW', 'discharge_MW', 'soc_MWh', 'import_cap_MW', 'export_cap_MW', 'loss_residual_MW', 'balance_residual_MW']
+combined_adverse 0 evening 1.5695 39.0888 10103.2
+central 0.25 evening 0.9367 39.4577 0.0
+central 0.25 managed 0.9242 39.4577 0.0
+combined_adverse 0.25 evening 1.3293 39.4577 11610.5
+combined_adverse 0.25 managed 1.3057 39.4577 10754.4
+central 0.5 evening 0.6732 39.8266 0.0
+central 0.5 managed 0.6485 39.8266 0.0
+combined_adverse 0.5 evening 1.0907 39.8266 13206.4
+combined_adverse 0.5 managed 1.0437 39.8266 11490.8
+central 0.75 evening 0.4101 40.1955 0.0
+central 0.75 managed 0.3732 40.1955 0.0
+combined_adverse 0.75 evening 0.8556 40.1955 15034.5
+combined_adverse 0.75 managed 0.783 40.1955 12295.6
+central 1 evening 0.1476 40.5645 0.0
+central 1 managed 0.0986 40.5645 0.0
+combined_adverse 1 evening 0.6253 40.5645 17227.5
+combined_adverse 1 managed 0.5254 40.5645 13288.0

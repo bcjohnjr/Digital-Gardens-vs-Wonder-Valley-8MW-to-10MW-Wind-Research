@@ -1,0 +1,33 @@
+stress,comparison,background_share,CCS,lower_tested_fraction,upper_tested_fraction,interpolated_uptake_fraction,status
+central,independent transition,0.5,0,0.0,0.0,0.0,already at or below comparator
+central,independent transition,0.5,90,0.0,0.0,0.0,already at or below comparator
+central,independent transition,0.5,95,0.0,0.0,0.0,already at or below comparator
+central,independent transition,0.5,100,0.25,0.5,0.3876672626618258,linear interpolation only
+central,independent transition,1.0,0,0.0,0.0,0.0,already at or below comparator
+central,independent transition,1.0,90,0.0,0.0,0.0,already at or below comparator
+central,independent transition,1.0,95,0.0,0.0,0.0,already at or below comparator
+central,independent transition,1.0,100,,,,no crossing on tested grid
+central,matched,1.0,0,0.0,0.0,0.0,already at or below comparator
+central,matched,1.0,90,0.0,0.0,0.0,already at or below comparator
+central,matched,1.0,95,0.0,0.0,0.0,already at or below comparator
+central,matched,1.0,100,,,,no crossing on tested grid
+central,programme-specific,0.0,0,0.0,0.0,0.0,already at or below comparator
+central,programme-specific,0.0,90,0.0,0.0,0.0,already at or below comparator
+central,programme-specific,0.0,95,0.0,0.0,0.0,already at or below comparator
+central,programme-specific,0.0,100,0.0,0.25,0.17661915406955875,linear interpolation only
+combined_adverse,independent transition,0.5,0,0.0,0.0,0.0,already at or below comparator
+combined_adverse,independent transition,0.5,90,0.0,0.0,0.0,already at or below comparator
+combined_adverse,independent transition,0.5,95,0.0,0.0,0.0,already at or below comparator
+combined_adverse,independent transition,0.5,100,,,,no crossing on tested grid
+combined_adverse,independent transition,1.0,0,0.0,0.0,0.0,already at or below comparator
+combined_adverse,independent transition,1.0,90,0.0,0.0,0.0,already at or below comparator
+combined_adverse,independent transition,1.0,95,0.0,0.0,0.0,already at or below comparator
+combined_adverse,independent transition,1.0,100,,,,no crossing on tested grid
+combined_adverse,matched,1.0,0,0.0,0.0,0.0,already at or below comparator
+combined_adverse,matched,1.0,90,0.0,0.0,0.0,already at or below comparator
+combined_adverse,matched,1.0,95,0.0,0.0,0.0,already at or below comparator
+combined_adverse,matched,1.0,100,,,,no crossing on tested grid
+combined_adverse,programme-specific,0.0,0,0.0,0.0,0.0,already at or below comparator
+combined_adverse,programme-specific,0.0,90,0.0,0.0,0.0,already at or below comparator
+combined_adverse,programme-specific,0.0,95,0.0,0.0,0.0,already at or below comparator
+combined_adverse,programme-specific,0.0,100,0.5,0.75,0.5367032488183101,linear interpolation only

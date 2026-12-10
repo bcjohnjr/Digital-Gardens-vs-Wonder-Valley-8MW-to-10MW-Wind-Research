@@ -1,0 +1,23 @@
+input keys ['W', 'S', 'H', 'L', 'IP', 'EP', 'IC', 'EC', 'Q']
+hourly fields ['wind_MW', 'solar_MW', 'hydro_MW', 'load_MW', 'network_loss_MW', 'import_MW', 'export_MW', 'B100_MW', 'HVO_MW', 'unserved_MW', 'curtail_MW', 'charge_MW', 'discharge_MW', 'soc_MWh', 'import_cap_MW', 'export_cap_MW', 'loss_residual_MW', 'balance_residual_MW']
+central 0 evening 1.2007 39.0888 0.0
+hourly fields ['wind_MW', 'solar_MW', 'hydro_MW', 'load_MW', 'network_loss_MW', 'import_MW', 'export_MW', 'B100_MW', 'HVO_MW', 'unserved_MW', 'curtail_MW', 'charge_MW', 'discharge_MW', 'soc_MWh', 'import_cap_MW', 'export_cap_MW', 'loss_residual_MW', 'balance_residual_MW']
+combined_adverse 0 evening 1.5695 39.0888 10103.2
+central 0.25 evening 1.0501 39.304 0.0
+central 0.25 managed 1.0428 39.304 0.0
+combined_adverse 0.25 evening 1.4324 39.304 10957.5
+combined_adverse 0.25 managed 1.4186 39.304 10458.6
+central 0.5 evening 0.8996 39.5192 0.0
+central 0.5 managed 0.8851 39.5192 0.0
+combined_adverse 0.5 evening 1.2963 39.5192 11873.9
+combined_adverse 0.5 managed 1.2688 39.5192 10877.5
+central 0.75 evening 0.7493 39.7344 0.0
+central 0.75 managed 0.7277 39.7344 0.0
+combined_adverse 0.75 evening 1.1606 39.7344 12805.0
+combined_adverse 0.75 managed 1.1193 39.7344 11305.1
+central 1 evening 0.5991 39.9496 0.0
+central 1 managed 0.5704 39.9496 0.0
+combined_adverse 1 evening 1.0256 39.9496 13782.9
+combined_adverse 1 managed 0.9701 39.9496 11733.2
+Projected 100 km scale: geodesic 99.9935 km
+PASS: household ledger, case counts, heat and farm no-double-count, charge conservation, V5 regression, balances, comparison arithmetic, matched/programme separation, funding reconciliation.

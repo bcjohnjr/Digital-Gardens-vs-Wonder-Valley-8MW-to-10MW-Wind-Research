@@ -1,0 +1,10 @@
+{
+  "cases": 18,
+  "baseline_regressions": 2,
+  "hourly_steps": 3363840,
+  "extra_heat_cases": 4,
+  "max_balance_error_MW": 3.154809746774845e-12,
+  "households": 310539,
+  "comparisons": 288,
+  "scope": "conditional programme; municipal current fossil inventory not verified"
+}
